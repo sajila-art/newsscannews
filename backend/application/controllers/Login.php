@@ -81,7 +81,7 @@ class Login extends CI_Controller {
             return;
         }
       
-        $login_id = $this->input->post('login_id', TRUE);
+        $login_id = $this->input->post('login_id');
         $password_plain = $this->input->post('password');
         
         $user = null;
