@@ -67,7 +67,7 @@ class Login extends CI_Controller {
         $this->load->view('login');
     }
 
-    public function authenticate() {  
+    public function authenticate() {  print_r($_POST);exit;
         if ($this->session->userdata('user')) {
             redirect('dashboard', 'refresh');
             return;
